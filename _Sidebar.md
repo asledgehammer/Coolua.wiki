@@ -1,4 +1,5 @@
 - [Introduction](wiki/Introduction)
+- [API](wiki/API)
 - [Classes](wiki/Class)
     - [Simple Class Example](wiki/SimpleClass)
     - [Super Classes](wiki/SuperClass)
