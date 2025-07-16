@@ -1,4 +1,4 @@
-- [Introduction](./wiki/Introduction)
+- [Introduction](./Introduction)
 - [API](wiki/API)
 - [Classes](wiki/Class)
     - [Simple Class Example](wiki/SimpleClass)
