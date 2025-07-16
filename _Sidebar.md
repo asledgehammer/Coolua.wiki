@@ -1,10 +1,10 @@
 - [Introduction](./Introduction)
 - [API](./API)
 - [Classes](./Class)
-    - [Super Classes](./SuperClass)
     - [Constructors](./ClassConstructors)
     - [Fields](./ClassFields)
     - [Methods](./ClassMethods)
     - [Abstract Classes](./AbstractClass)
     - Examples
-      - [Simple Class Example](./SimpleClass)
+      - [Simple Class](./SimpleClass)
+      - [Super Class](./SuperClass)
