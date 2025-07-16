@@ -5,6 +5,6 @@
     - [Fields](./ClassFields)
     - [Methods](./ClassMethods)
     - [Abstract Classes](./AbstractClass)
-    - Examples
-      - [Simple Class](./SimpleClass)
-      - [Super Class](./SuperClass)
+- Examples
+  - [Simple Class](./SimpleClass)
+  - [Super Class](./SuperClass)
