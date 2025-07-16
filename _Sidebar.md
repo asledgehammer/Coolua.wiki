@@ -1,10 +1,13 @@
 - [Introduction](./Introduction)
 - [API](./API)
-- Structs
+- [Structs](./Structs)
     - [Class](./Class)
+    - [Interface](./Interface)
     - [Constructor](./Constructor)
     - [Field](./Field)
     - [Method](./Method)
+    - [Static](./Static)
+- [Documentation](./Documentation)
 - Examples
   - [Simple Class](./SimpleClass)
   - [Super Class](./SuperClass)
