@@ -1,10 +1,10 @@
 Welcome to the Coolua wiki!
 
-- [Introduction](./Introduction.md)
-- [Classes](./Class.md)
-    - [Simple Class Example](./SimpleClass.md)
-    - [Super Classes](./SuperClass.md)
-    - [Constructors](./ClassConstructors.md)
-    - [Fields](./ClassFields.md)
-    - [Methods](./ClassMethods.md)
-    - [Abstract Classes](./AbstractClass.md)
+- [Introduction](wiki/Introduction.md)
+- [Classes](wiki/Class.md)
+    - [Simple Class Example](wiki/SimpleClass.md)
+    - [Super Classes](wiki/SuperClass.md)
+    - [Constructors](wiki/ClassConstructors.md)
+    - [Fields](wiki/ClassFields.md)
+    - [Methods](wiki/ClassMethods.md)
+    - [Abstract Classes](wiki/AbstractClass.md)
